@@ -1,0 +1,26 @@
+{
+  "name": "quasar-vite-84-repro",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit",
+    "postinstall": "quasar prepare --silent"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.1.0",
+    "quasar": "^2.36.0",
+    "vue": "^3.5.22",
+    "vue-router": "^5.0.6"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^3.10.4",
+    "@types/node": "^22.19.11",
+    "@vitejs/plugin-vue-jsx": "^5.1.7",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "typescript": "^6.0.0",
+    "vite": "~8.4.0",
+    "vue-tsc": "^3.3.3"
+  }
+}
